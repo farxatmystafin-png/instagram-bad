@@ -1,0 +1,110 @@
+<!DOCTYPE html><html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fun Time — Сайт сервера</title>
+  <style>
+    /* Простая, современная адаптивная верстка, плавные анимации */
+    :root{--accent:#06b6d4;--dark:#0f172a;--muted:#6b7280}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Arial,sans-serif;margin:0;background:#f8fafc;color:#0f172a}
+    header{background:linear-gradient(90deg,#0ea5a4,#0369a1);color:white;padding:28px 16px;text-align:center}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    .hero{display:grid;grid-template-columns:1fr;gap:20px;align-items:center}
+    .card{background:white;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.06);padding:18px}
+    h1{font-size:28px;margin:0 0 6px}
+    p.lead{margin:0;color:var(--muted)}
+    .flex{display:flex;gap:12px;align-items:center}
+    .btn{background:var(--accent);color:white;padding:10px 14px;border-radius:10px;border:0;cursor:pointer;font-weight:600}
+    .ghost{background:transparent;border:1px solid #e6eef2;padding:8px 12px;border-radius:10px}
+    .two-cols{display:grid;grid-template-columns:1fr 360px;gap:18px}
+    @media (max-width:900px){.two-cols{grid-template-columns:1fr}}
+    .server-info{font-size:15px}
+    .monitor{font-family:monospace;font-size:14px}
+    footer{padding:16px;text-align:center;color:var(--muted);font-size:14px}
+    /* simple animations */
+    .pulse{animation:pulse 2.2s infinite}
+    @keyframes pulse{0%{transform:scale(1)}50%{transform:scale(1.02)}100%{transform:scale(1)}}
+    .danger{background:#fff5f5;border-left:4px solid #f87171}
+    ul.clean{padding-left:18px;margin:8px 0}
+    .donate{display:flex;flex-wrap:wrap;gap:10px}
+    .donate .btn{padding:10px 12px}
+    .footer-grid{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Почему Instagram может быть опасен</h1>
+      <p class="lead">Факты о рисках: мошенничество, запрещённый контент, сбор данных, манипуляции</p>
+    </div>
+  </header>  <main class="container" style="margin-top:18px"><section class="card danger">
+  <p style="font-size:14px;color:var(--muted);margin:0 0 8px"><em>Комментарий основан на мнении известных общественных деятелей, психологов и экспертов по цифровой безопасности, которые предупреждают о рисках Instagram для подростков и общества.</em></p>
+  <h2 style="margin-top:0">Основные опасности Instagram</h2>
+  <ul class="clean">
+    <li>Мошенничество: фальшивые розыгрыши, фишинговые ссылки, "переведи деньги — вернём больше"</li>
+    <li>Реклама запрещённых веществ и нелегальных услуг</li>
+    <li>Вымогательство и шантаж (особенно у подростков)</li>
+    <li>Попытки украсть аккаунты и личные данные через фейковые страницы входа</li>
+    <li>Насаживание нереалистичных стандартов красоты и жизни, что может вредить психике</li>
+    <li>Пропаганда токсичных идей и риск наткнуться на опасные сообщества</li>
+  </ul>
+</section>
+
+<section style="margin-top:18px" class="card">
+  <h3 style="margin-top:0">Как мошенники действуют</h3>
+  <ul class="clean">
+    <li>Предлагают быстрый заработок или инвестиции</li>
+    <li>Выдавают себя за блогеров или официальные компании</li>
+    <li>Создают фейковые магазины и выманивают предоплату</li>
+    <li>Просит код из SMS — чтобы украсть аккаунт</li>
+  </ul>
+</section>
+
+<section style="margin-top:18px" class="card">
+  <h3 style="margin-top:0">Как защититься</h3>
+  <ul class="clean">
+    <li>Не отправляй личные данные незнакомым людям</li>
+    <li>Не переходи по подозрительным ссылкам</li>
+    <li>Включи двухфакторную защиту (2FA)</li>
+    <li>Не верь "легким деньгам" и розыгрышам без доказательств</li>
+  </ul>
+</section>
+
+<section style="margin-top:18px" class="card">
+  <h3 style="margin-top:0">Что говорят эксперты</h3>
+  <p style="margin:6px 0;color:var(--muted)">Многие специалисты в области психологии и цифровой безопасности предупреждают о рисках социальных сетей.</p>
+  <ul class="clean">
+    <li><strong>Джин Твенге</strong>, профессор психологии, пишет, что соцсети могут усиливать тревожность и депрессию у подростков.</li>
+    <li><strong>Джонатан Хайдт</strong>, исследователь общественного влияния цифровых технологий, отмечает, что платформы могут формировать зависимость и влиять на самооценку.</li>
+    <li><strong>Филип Зимбардо</strong>, известный психолог, обсуждал влияние цифровой среды на поведение и социальные навыки молодежи.</li>
+  </ul>
+</section>
+
+</main>  <footer>
+    <div class="container footer-grid">
+      <div>© 2025 Fun Time</div>
+      <div style="color:var(--muted)">Сайт сгенерирован автоматически — замените содержимое под свои нужды</div>
+    </div>
+  </footer>  <script>
+    // Простая имитация мониторинга онлайна
+    function randInt(a,b){return Math.floor(Math.random()*(b-a+1))+a}
+    function updateMonitor(){
+      const players = randInt(0,128)
+      const motd = ['Anarchy mode','Survival chaos','No rules'][randInt(0,2)]
+      document.getElementById('monitor').textContent = `Игроков онлайн: ${players} | MOTD: ${motd} | TPS: ${ (randInt(17,20)) }`;
+    }
+    updateMonitor();
+    function toggleServer(){ updateMonitor(); alert('Монитор обновлён (имитация). Для реального мониторинга подключите API).') }
+
+    // Копирование IP
+    function copyIP(){ navigator.clipboard && navigator.clipboard.writeText('play.funtime.example').then(()=>alert('IP скопирован')) }
+
+    function donate(method){
+      alert('Открыть платежную форму: ' + method + '
+(Здесь должен быть реальный платежный шлюз)')
+    }
+
+    function openDonate(){ donate('card') }
+  </script></body>
+</html>
